@@ -1,0 +1,8 @@
+{
+  "appId": "com.liveorbe.app",
+  "appName": "Orbe Vivo",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

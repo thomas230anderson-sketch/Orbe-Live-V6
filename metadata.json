@@ -1,0 +1,6 @@
+{
+  "name": "Orbe Vivo — Relógio Orbital",
+  "description": "Relógio orbital e diagrama astronômico vivo em 3D com WebGL, mostrando posições planetárias exatas, fases lunares, alinhamentos por data e localização GPS na Terra.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
